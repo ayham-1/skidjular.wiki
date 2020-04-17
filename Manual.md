@@ -22,15 +22,7 @@
    - Force creates the week.
 + `skidjular skids this`
    - Outputs to stdout this week's project.
-+ `skidjular skids set $(day) $(proj)`
-   - Sets this week's `$(day)` to `$(proj)`
-+ `skidjular skids set $(day) $(proj)`
-   - Sets this week's `$(day)` to `$(proj)`
-+ `skidjular skids set this lazy`
-   - Force sets this week's project automatically.
-+ `skidjular skids set lazy`
-   - Sets next unset week's projects automatically.
-+ `skidjular set i/interactive`
++ `skidjular set`
    - sets next unset week's projects interactively.
 + `skidjular history`
    - outputs to stdout the history.
